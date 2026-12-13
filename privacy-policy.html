@@ -51,51 +51,52 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <div class="meta">App: <strong>Starts Up: Sky Fighter</strong> (<code>com.aistudio.startsup.skyfgt</code>) • Effective Date: December 8, 2026</div>
+    <div class="meta">App: <strong>Starts Up: Sky Fighter</strong> (<code>com.aistudio.startsup.skyfgt</code>) • Effective Date: December 13, 2026</div>
 
     <h2>1. Scope &amp; Overview</h2>
-    <p>This Privacy Policy explains how Anik / Starts Up Studio ("we", "us", or "our") collects, uses, stores, and protects information when you install or play <strong>Starts Up: Sky Fighter</strong> (Package ID: <code>com.aistudio.startsup.skyfgt</code>). We follow a privacy-by-design and data-minimization approach: you can launch and play offline immediately, or sign in with Google to unlock the one-time +100 Sign-In Bonus and Cloud Sync.</p>
+    <p>This Privacy Policy explains how Anik / Starts Up Studio ("we", "us", or "our") collects, uses, stores, and protects information when you install or play <strong>Starts Up: Sky Fighter</strong> (Package ID: <code>com.aistudio.startsup.skyfgt</code>). We follow a privacy-by-design and data-minimization approach: you can launch and play Campaign or Endless Survival modes offline immediately, or sign in with Google to claim the one-time +100 Sign-In Bonus, enable Cloud Sync, and compete on the Global Top Pilots Leaderboard.</p>
 
     <h2>2. Information Stored Locally on Your Device</h2>
     <p>To support smooth offline gameplay, the app stores the following records locally using Android Room and Preferences DataStore:</p>
     <ul>
-      <li><strong>Gameplay progress &amp; inventory:</strong> High score, highest wave, flight count, independent unlocked levels (1–50 per difficulty mode: Easy, Medium, Hard), active difficulty, Sky Coins, Real-Life cores, unlocked/equipped Jet Skins, Power Boosters, and Daily 12:00 AM bonus streak dates.</li>
-      <li><strong>App preferences &amp; pilot profile:</strong> Sound effects toggle, Dark/Light theme mode, pilot display name, callsign, optional receipt email address, and your chosen emblem or app-private Photo Picker avatar.</li>
-      <li><strong>Account Security PIN (hashed only):</strong> If you configure a 4–6 digit Security PIN, the app stores only a random cryptographic salt and salted SHA-256 hash—never your plaintext PIN.</li>
-      <li><strong>Order &amp; exchange history:</strong> Non-sensitive Google Play Coin pack purchase records and Real-Life / Jet Skin coin exchange records (Order/Reference ID, timestamp, item granted, and SHA-256 local audit signature).</li>
+      <li><strong>Gameplay progress &amp; inventory:</strong> High score, Endless Survival highest wave, flight count, independent unlocked levels and 1–3 Star ratings (1–50 per difficulty mode: Easy, Medium, Hard across 5 War Sectors), active difficulty, Sky Coins, Real-Life cores, unlocked/equipped Jet Skins, permanent Hangar Upgrades (Weapon Overclock, Titanium Hull Armor, and Magnet Core Lv 1–5), Power Boosters, Daily 12:00 AM bonus dates, and Daily Pilot Missions progress/claims.</li>
+      <li><strong>App preferences &amp; pilot profile:</strong> Sound SFX toggle, Midnight Dark / Daylight Light theme mode (configured via the top-right Settings icon), pilot display name, callsign, optional receipt email address, and your chosen emblem or app-private Photo Picker avatar.</li>
+      <li><strong>Account Security PIN (hashed only):</strong> If you configure a 4–6 digit Security PIN to protect Store and Exchange transactions, the app stores only a random cryptographic salt and salted SHA-256 hash—never your plaintext PIN.</li>
+      <li><strong>Order &amp; exchange history:</strong> Non-sensitive Google Play Coin pack purchase records from the Store and Exchange records (Real-Life cores, Jet Skins, and Hangar Upgrades—Order/Reference ID, timestamp, item granted, and SHA-256 local audit signature).</li>
     </ul>
 
-    <h2>3. Optional Google Sign-In &amp; Firebase Cloud Sync</h2>
-    <p>Signing in with Google is optional for regular flight play, and required to claim the one-time +100 Sky Coin Sign-In Bonus and Cloud Sync:</p>
+    <h2>3. Optional Google Sign-In, Cloud Sync &amp; Global Leaderboard</h2>
+    <p>Signing in with Google is optional for regular offline play, and required to claim the one-time +100 Sky Coin Sign-In Bonus, enable Cloud Sync, and appear on the Global Leaderboard:</p>
     <ul>
       <li><strong>Authentication:</strong> Uses Android Credential Manager and Google Firebase Authentication to verify your Google ID token.</li>
-      <li><strong>Cloud Firestore Sync:</strong> Your Firebase User ID (UID), display name, email address, pilot callsign, Sky Coins, Real-Life cores, inventory, high score, per-mode unlocked levels (Easy/Medium/Hard 1–50), unlocked and equipped Jet Skins, daily reward streak dates, one-time Sign-In Bonus claim flags, Security PIN lock flags, and Store Purchase &amp; Exchange History receipts are synced over encrypted HTTPS/TLS to Google Cloud Firestore so your progress, balances, and transaction history persist across reinstalls and devices and duplicate bonuses are prevented.</li>
+      <li><strong>Cloud Firestore Sync:</strong> Your Firebase User ID (UID), display name, email address, pilot callsign, Sky Coins, Real-Life cores, inventory, high score, Endless highest wave, per-mode unlocked levels &amp; Star ratings (Easy/Medium/Hard 1–50), unlocked and equipped Jet Skins, Hangar Upgrade tiers (Weapon/Armor/Magnet Lv 1–5), daily reward &amp; mission states, one-time Sign-In Bonus claim flags, Security PIN lock flags, and Store/Exchange History receipts are synced over encrypted HTTPS/TLS to Google Cloud Firestore so your progress and balances persist across reinstalls and devices and duplicate bonuses are prevented.</li>
+      <li><strong>Global Top Pilots Leaderboard:</strong> When signed in with Google, your Pilot Display Name, Callsign, High Score, Endless Highest Wave, Total Campaign Stars, and Equipped Jet Skin are shared on the Top 20 Pilots Global Leaderboard hosted in Cloud Firestore.</li>
       <li><strong>Sign Out Anytime:</strong> You may sign out anytime from Profile &amp; Security.</li>
     </ul>
 
     <h2>4. Device Permissions &amp; Android Photo Picker</h2>
     <ul>
-      <li><strong>Internet Access Only:</strong> The app declares only the standard <code>INTERNET</code> permission needed for Google Play Billing and optional Google Sign-In / Cloud Firestore sync.</li>
-      <li><strong>Zero-Permission Photo Picker:</strong> Selecting a custom pilot photo in Settings uses the official Android system Photo Picker (<code>PickVisualMedia</code>), granting one-time read access solely to the single photo you choose and saving a local copy inside app-private storage.</li>
+      <li><strong>Internet Access Only:</strong> The app declares only the standard <code>INTERNET</code> permission needed for Google Play Billing and optional Google Sign-In, Cloud Firestore sync, and Leaderboard updates.</li>
+      <li><strong>Zero-Permission Photo Picker:</strong> Selecting a custom pilot photo from the corner Settings dialog uses the official Android system Photo Picker (<code>PickVisualMedia</code>), granting one-time read access solely to the single photo you choose and saving a local copy inside app-private storage.</li>
       <li><strong>No Invasive Permissions:</strong> Starts Up: Sky Fighter never requests broad storage permissions (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>), precise or background location, camera, microphone, contacts, SMS, or call logs.</li>
     </ul>
 
-    <h2>5. In-App Purchases &amp; Google Play Billing</h2>
-    <p>Optional consumable Sky Coin packs (<code>coin_pack_10</code> through <code>coin_pack_4000</code>) are processed exclusively through the official Google Play Billing Library (v9.1.0). All payment instruments (cards, UPI, carrier billing, or Google Play balance) are handled solely by Google LLC under Google's Privacy Policy and Google Payments Terms. We never access, process, or store your payment card number, CVV, or bank credentials. Tapping "Send Receipt to Email" opens your own email app with a draft receipt.</p>
+    <h2>5. Store In-App Purchases &amp; Exchange Receipts</h2>
+    <p>The Store section is dedicated to 22 optional consumable Sky Coin packs (<code>coin_pack_10</code> through <code>coin_pack_4000</code>) processed exclusively through the official Google Play Billing Library (v9.1.0). All payment instruments (cards, UPI, carrier billing, or Google Play balance) are handled solely by Google LLC under Google's Privacy Policy and Google Payments Terms. We never access, process, or store your payment card number, CVV, or bank credentials. The History button in the Store and Exchange lets you review Coin purchases alongside Real-Life, Jet Skin, and Hangar Upgrade exchange records, and tapping "Send Receipt to Email" opens your own email app with a draft receipt.</p>
 
     <h2>6. Zero Third-Party Ads, Trackers, or Data Selling</h2>
     <p>Starts Up: Sky Fighter contains zero third-party advertising SDKs, zero ad-mediation networks, zero cross-app behavioral trackers, and zero data-broker integrations. We never sell, rent, or trade your personal data.</p>
 
     <h2>7. Children's Privacy (COPPA, GDPR-K &amp; Families)</h2>
-    <p>We do not knowingly collect personal data from children under 13 years of age (or the applicable age of digital consent in your country, up to 16 in parts of the EEA) without verifiable parental consent. Parents and legal guardians are encouraged to enable purchase authentication in Google Play settings and use our optional in-app Security PIN lock. If you believe a child has signed in or shared personal data without consent, email <a href="mailto:anikmain121@gmail.com">anikmain121@gmail.com</a> and we will promptly delete it.</p>
+    <p>We do not knowingly collect personal data from children under 13 years of age (or the applicable age of digital consent in your country, up to 16 in parts of the EEA) without verifiable parental consent. Parents and legal guardians are encouraged to enable purchase authentication in Google Play settings and use our optional in-app Security PIN lock for Store purchases and Exchange redemptions. If you believe a child has signed in or shared personal data without consent, email <a href="mailto:anikmain121@gmail.com">anikmain121@gmail.com</a> and we will promptly delete it.</p>
 
     <h2>8. Data Security &amp; Retention</h2>
-    <p>All communication with Google Play Billing, Firebase Authentication, and Cloud Firestore is encrypted in transit via HTTPS/TLS. Security PINs use per-user cryptographic salting and SHA-256 hashing. Unsynced guest saves live only on your device until storage is cleared or the app is uninstalled; cloud-synced pilot profiles and purchase/exchange history receipts remain in Firebase while your account is active.</p>
+    <p>All communication with Google Play Billing, Firebase Authentication, and Cloud Firestore is encrypted in transit via HTTPS/TLS. Security PINs use per-user cryptographic salting and SHA-256 hashing. Unsynced guest saves live only on your device until storage is cleared or the app is uninstalled; cloud-synced pilot profiles, leaderboard entries, and purchase/exchange history receipts remain in Firebase while your account is active.</p>
 
     <h2>9. Your Rights &amp; How to Delete Your Data</h2>
     <ul>
-      <li><strong>Instant Local Deletion:</strong> Erase all locally stored progress, balances, avatar files, settings, and receipt logs anytime via <em>Android Settings &gt; Apps &gt; Starts Up: Sky Fighter &gt; Storage &gt; Clear Storage</em>, or by uninstalling the app.</li>
-      <li><strong>Cloud Account &amp; History Deletion:</strong> Email <a href="mailto:anikmain121@gmail.com">anikmain121@gmail.com</a> with the subject "Data Deletion Request" (including your Google account email or Firebase UID) to request permanent removal of your Cloud Firestore pilot profile, synced history records, and support correspondence.</li>
+      <li><strong>Instant Local Deletion:</strong> Erase all locally stored progress, balances, Hangar Upgrades, avatar files, settings, and receipt logs anytime via <em>Android Settings &gt; Apps &gt; Starts Up: Sky Fighter &gt; Storage &gt; Clear Storage</em>, or by uninstalling the app.</li>
+      <li><strong>Cloud Account, Leaderboard &amp; History Deletion:</strong> Email <a href="mailto:anikmain121@gmail.com">anikmain121@gmail.com</a> with the subject "Data Deletion Request" (including your Google account email or Firebase UID) to request permanent removal of your Cloud Firestore pilot profile, Global Leaderboard entry, synced history records, and support correspondence.</li>
     </ul>
 
     <h2>10. Policy Updates &amp; Privacy Contact</h2>
